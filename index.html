@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FF CLASH</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+
+    /* Softer Pink + Soft Gray */
+    background:
+    linear-gradient(
+        135deg,
+        #ffdbe6,
+        #f3f3f3,
+        #ebebeb,
+        #ffe5ee
+    );
+
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+}
+
+/* Soft Glow */
+body::before,
+body::after{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    filter:blur(100px);
+    z-index:-1;
+}
+
+body::before{
+    background:#ffc7d8;
+    top:-120px;
+    left:-120px;
+    opacity:0.45;
+}
+
+body::after{
+    background:#ededed;
+    bottom:-120px;
+    right:-120px;
+    opacity:0.7;
+}
+
+@keyframes bg{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+.box{
+    width:330px;
+    padding:45px 25px;
+    text-align:center;
+
+    background:rgba(255,255,255,0.22);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:30px;
+
+    border:1px solid rgba(255,255,255,0.35);
+
+    box-shadow:
+    0 10px 40px rgba(255,182,201,0.18),
+    0 10px 30px rgba(0,0,0,0.05);
+}
+
+h1{
+    font-size:42px;
+    color:#2d2d2d;
+    margin-bottom:12px;
+    letter-spacing:2px;
+}
+
+p{
+    color:#707070;
+    font-size:17px;
+    margin-bottom:35px;
+}
+
+.download-btn{
+    display:inline-block;
+    text-decoration:none;
+
+    background:linear-gradient(
+        135deg,
+        #ff9fba,
+        #bdbdbd
+    );
+
+    color:white;
+
+    padding:16px 38px;
+
+    border-radius:18px;
+
+    font-size:18px;
+    font-weight:bold;
+
+    transition:0.3s;
+
+    box-shadow:
+    0 5px 20px rgba(255,159,186,0.28);
+}
+
+.download-btn:hover{
+    transform:scale(1.05);
+}
+
+.bottom{
+    margin-top:28px;
+    color:#7d7d7d;
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="box">
+
+    <h1>FF CLASH</h1>
+
+    <p>Download Latest Version</p>
+
+    <!-- APK LINK -->
+    <a class="download-btn"
+    href=https://drive.google.com/uc?export=download&id=1_R_7XOpvdsYA6uFtetFtA9WNc9hWzzBW>
+    DOWNLOAD APP
+    </a>
+
+    <div class="bottom">
+        Safe • Fast • Secure
+    </div>
+
+</div>
+
+</body>
+</html>
